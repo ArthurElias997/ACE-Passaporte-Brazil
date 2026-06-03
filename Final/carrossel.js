@@ -3,7 +3,7 @@ let indexAtual = 0;
 function mudarSlide(direcao) {
   const slides = document.querySelectorAll('.slide');
   const totalSlides = slides.length;
-  const container = document.querySelector('.carousel-container');
+  const container = document.querySelector('.carrossel-container');
 
   // Atualiza o índice do slide atual
   indexAtual += direcao;
