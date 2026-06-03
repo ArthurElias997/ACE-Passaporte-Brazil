@@ -1,0 +1,91 @@
+/* Importação de fontes personalizadas */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    margin: 0;
+    font-family: poppins;
+    background-color: rgb(255, 255, 255);
+}
+
+/* HEADER  */
+/* By Carls */
+.header {
+    background-color: rgb(235, 235, 255);
+    color: black;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items:baseline
+}
+.logo {
+    padding-top: 10px;
+    display: left;
+    flex: 1;
+}
+.menu {
+    font-size: 20px;
+    list-style: none;
+    display: flex;
+    padding: 0;
+    flex: 2;
+    justify-content: center;
+}
+
+/* Estilo dos Links */
+.menu li a {
+    text-decoration: none;
+    color: black;
+    padding: 8px 15px;
+}
+.header::after {
+content: "";
+flex: 1;
+}
+
+/* CARROSSEL */
+.carrossel {
+  position: relative;
+  height: 400px; /* Altura do seu carrossel */
+  overflow: hidden; /* Esconde os slides que ficam de fora */
+}
+
+.carousel-container {
+  display: flex;
+  box-shadow: 0 0x 5px #000000e8;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out; /* Dá o efeito suave de deslizar */
+}
+
+.slide {
+  min-width: 100%; /* Cada slide ocupa 100% da largura do carrossel */
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  font-size: 2rem;
+  color: white;
+  font-weight: bold;
+}
+
+/* Estilo dos botões */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 10%;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
