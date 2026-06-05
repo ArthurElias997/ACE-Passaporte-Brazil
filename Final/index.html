@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Passaporte Brazil</title>
-    <!--Coisas ai man-->
     <link rel="stylesheet" href="carrossel.css">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,80 +12,121 @@
     <script src="carrossel.js" defer></script>
 </head>
 <body>
-    <!--
-    100% Feito pelo Carls!!! (E destruído por mim...) 
-    Header    
-    -->
+    <!-- HEADER ~ By Carlos -->
     <header class="header">
-            <div class="logo"><img src="https://i.pinimg.com/originals/2e/a2/f8/2ea2f8645e6c98b436a20099a0e6ba11.png" width="100px" height="100px"></div>
-            <ul class="menu">
-                <!--
-                Quem somos;
-                Serviços;
-                Documentação necessária;
-                Depoimentos.
-                -->
-                <li><a href="#">Quem somos</a></li>
-                <li><b>|</b></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><b>|</b></li>
-                <li><a href="#">Documentação necessária</a></li>
-                <li><b>|</b></li>
-                <li><a href="#">Depoimentos</a></li>
-            </ul>
-        </header>
-    <!-- ^ Feito pelo Carls!!! ^ -->
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://i.pinimg.com/originals/2e/a2/f8/2ea2f8645e6c98b436a20099a0e6ba11.png" alt="Passaporte Brazil">
+                </a>
+            </div>
+            <nav class="navbar">
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#quem_somos">Quem Somos</a></li>
+                    <li><a href="index.html#servicos">Serviços</a></li>
+                    <li><a href="Doc.html">Documentação</a></li>
+                    <li><a href="depoimentos.html">Depoimentos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
     <!-- CARROSSEL DE IMAGENS -->
     <div class="carrossel">
-    <div class="carrossel-container">
-        <div class="slide" style="background-color: #febde2;">IMG1</div>
-        <div class="slide" style="background-color: #4ea1cd;">IMG2</div>
-        <div class="slide" style="background-color: #f6a957;">IMG3</div>
+        <div class="carrossel-container">
+            <div class="slide"><img src="../img/bridge.jpg" alt="Cristo Redentor"></div>
+            <div class="slide"><img src="../img/city.jpg" alt="Cidade"></div>
+            <div class="slide"><img src="../img/vale.jpg" alt="Vale"></div>
+        </div>
+        <!-- PREV/NEXT ~ Carrosel -->
+        <button class="btn prev" onclick="mudarSlide(-1)">←</button>
+        <button class="btn next" onclick="mudarSlide(1)">→</button>
     </div>
 
-    <button class="btn prev" onclick="mudarSlide(-1)">←</button>
-    <button class="btn next" onclick="mudarSlide(1)">→</button>
-    </div>
+    <!-- HOMEPAGE ~ By Arthur -->
+    <!-- QUEM SOMOS ~ Homepage -->
     <br><center><hr width="90%" color="gray"></center><br>
-
-    <!-- SERVIÇOS -->
+    <!-- QUEM SOMOS -->
     <div class="titulo">
-        <h1 id="servicos">SERVIÇOS</h1>
+        <center><h1 id="quem_somos">QUEM SOMOS</h1></center>
     </div>
+    <!-- QUADRO ~ Quem somos -->
+    <div class="quadro">
+        <div class="quadro-container">
+            <div class="quadro-card">
+                <div class="card-content">
+                    <p>Ipsum velit deserunt adipisicing nisi reprehenderit tempor irure esse incididunt nostrud. Lorem sunt qui quis cillum tempor. Nisi est nisi officia commodo ad. Cillum consequat ea et nostrud occaecat reprehenderit ad proident Lorem consequat culpa. Elit adipisicing magna duis laborum ipsum qui. Aute fugiat est ex esse ea ipsum aliqua laboris ex ad minim laboris.</p>
+                </div>
+            </div>
+            <div class="quadro-card">
+                <img src="../img/bridge.jpg" alt="Cristo Redentor">
+            </div>
+        </div>
+    </div>
+    
+    <!-- SERVIÇOS ~ Homepage -->
+    <br><center><hr width="90%" color="gray"></center><br>
+    <div class="titulo">
+        <center><h1 id="servicos">SERVIÇOS</h1></center>
+    </div>
+    <!-- CARDS ~ Homepage -->
     <div class="card-container">
         <div class="card">
-            <img src="XXX">
+            <img src="../img/bridge.jpg" alt="Cristo Redentor">
             <div class="card-content">
                 <h3>NATURALIZAÇÃO</h3>
-                <p>Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh!</p>
+                <p>Esse in incididunt adipisicing eiusmod ipsum id est laborum adipisicing magna. Commodo mollit elit ex officia qui aute voluptate laborum voluptate ad. In velit reprehenderit non sunt anim do nulla sint.</p>
             </div>
+            <!-- LINK EXTERNO DOU -->
             <div class="link-dou">
                 <a href="https://www.example.com">Diário Oficial da União</a>
             </div>
         </div>
         <div class="card">
-            <img src="XXX">
+            <img src="../img/bridge.jpg" alt="Cristo Redentor">
             <div class="card-content">
                 <h3>OUTRO</h3>
-                <p>Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh!</p>
+                <p>Est officia amet id veniam id cillum ipsum ad ex adipisicing do est labore aute. Ex in aliqua id non exercitation sit et enim. Do do quis sit deserunt velit cupidatat cillum aliqua nostrud veniam anim aliquip deserunt pariatur. In irure cillum amet pariatur commodo sunt cillum elit consectetur occaecat deserunt id duis.</p>
             </div>
         </div>
         <div class="card">
-            <img src="XXX">
+            <img src="../img/bridge.jpg" alt="Cristo Redentor">
             <div class="card-content">
                 <h3>OUTRO</h3>
-                <p>Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh!</p>
+                <p>Lorem exercitation ullamco ipsum ad sunt aliquip officia. Commodo consectetur aliquip ut irure ea proident magna in occaecat veniam excepteur deserunt commodo. Nulla proident exercitation nostrud ut ullamco dolore adipisicing reprehenderit nostrud laboris incididunt anim. Consectetur voluptate anim et culpa pariatur occaecat officia irure velit aute irure anim irure.</p>
             </div>
         </div>
         <div class="card">
-            <img src="XXX">
+            <img src="../img/bridge.jpg" alt="Cristo Redentor">
             <div class="card-content">
                 <h3>OUTRO</h3>
-                <p>Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh! Blehhh!</p>
+                <p>Voluptate sunt ut nulla culpa excepteur elit. Officia laboris aute velit non ex qui cillum. Cupidatat esse ullamco est irure. Consectetur aliquip velit amet nulla id excepteur consectetur nostrud deserunt aliquip fugiat. Magna Lorem nisi aute cillum velit eu esse dolore. Labore minim reprehenderit veniam proident irure nisi officia adipisicing id enim pariatur tempor irure. Esse dolor duis magna esse fugiat occaecat fugiat qui pariatur velit do.</p>
             </div>
         </div>
     </div>
 
+<!-- FOOTER ~ By Antonio -->
+<footer class="custom-footer">
+    <div class="footer-top">
+        <div class="footer-column">
+            <h3>CONTATO</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+        </div>
+        
+        <div class="footer-image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZDktMkQHl1ybtPqlF0XBGhu_3Gx8QGDowg&s" alt="That fucking bird that i hate">
+        </div>
+        
+        <div class="footer-column">
+            <h3>ENDEREÇO</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>Aliquip consequat laborum do dolore sit aute nisi qui Lorem in exercitation.</p>
+    </div>
+</footer>
 </body>
 </html>

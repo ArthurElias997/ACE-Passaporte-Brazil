@@ -1,3 +1,4 @@
+// JS para o funcionamento do carrossel.
 let indexAtual = 0;
 
 function mudarSlide(direcao) {
@@ -8,15 +9,15 @@ function mudarSlide(direcao) {
   // Atualiza o índice do slide atual
   indexAtual += direcao;
 
-  // Se passar do último, volta pro primeiro
+  // Retorno ao pirmeiro slide caso o usuário chege no último
   if (indexAtual >= totalSlides) {
     indexAtual = 0;
   }
-  // Se for antes do primeiro, vai pro último
+  // Avanço ao último slide caso o usuário volte um índice no primeiro slide
   if (indexAtual < 0) {
     indexAtual = totalSlides - 1;
   }
 
-  // Move o container horizontalmente baseado no índice
+  // Move o container horizontalmente multiplos de 100%
   container.style.transform = `translateX(${-indexAtual * 100}%)`;
 }
