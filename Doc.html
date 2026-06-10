@@ -4,23 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Passaporte Brazil</title>
-    <link rel="stylesheet" href="carrossel.css">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="menu.js" defer></script>
+    <link rel="icon" href="favicon_io/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
 </head>
 <body>
-    <!-- HEADER ~ By Carlos -->
+    <!-- HEADER (Carlos) -->
     <header class="header">
         <div class="header-container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="https://i.pinimg.com/originals/2e/a2/f8/2ea2f8645e6c98b436a20099a0e6ba11.png" alt="Passaporte Brazil">
+                    <img src="assets/img/LogoMini.png" alt="Passaporte Brazil">
                 </a>
             </div>
             <nav class="navbar">
-                <ul class="menu">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <ul class="menu" id="menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#quem_somos">Quem Somos</a></li>
                     <li><a href="index.html#servicos">Serviços</a></li>
@@ -31,67 +37,142 @@
         </div>
     </header>
 
-    <!-- DOCUMENTAÇÃO ~ By Guilherme -->
+    <!-- DOCUMENTAÇÃO (Guilherme) -->
     <br><center><hr width="90%" color="gray"></center><br>
     <div class="titulo">
         <center><h1>DOCUMENTAÇÃO</h1></center>
     </div>
-    <!-- CARDS ~ Documentação -->
     <div class="card-container">
-        <div class="col">
-            <div class="card">
-                <div class="card-content">
-                    <h3>Card title</h3>
-                    <p>Non excepteur do ut eiusmod exercitation nostrud consectetur amet dolore cupidatat. Ea sit deserunt dolor tempor aute ullamco dolor Lorem voluptate tempor elit aliqua. Veniam amet et eu ipsum tempor qui elit officia non.</p>
-                </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>NATURALIZAÇÃO</h3>
+                <p>Assessoria completa para obtenção da cidadania brasileira por naturalização, incluindo análise documental, protocolos, acompanhamento junto à Polícia Federal e Ministério da Justiça e Segurança Pública.</p>
+                <ul>
+                    <li><p>CRNM/RNE ou Carteira de Registro Nacional Migratório;</p></li>
+                    <li><p>CPF;</p></li>
+                    <li><p>Passaporte;</p></li>
+                    <li><p>Comprovantes de residência;</p></li>
+                    <li><p>Certidão de nascimento ou casamento;</p></li>
+                    <li><p>Certidões criminais;</p></li>
+                    <li><p>Comprovante de conhecimento da língua portuguesa;</p></li>
+                    <li><p>Demais documentos conforme análise individual.</p></li>
+                </ul>
+            </div>
+            <div class="link-dou">
+                <a href="https://www.in.gov.br/consulta">Diário Oficial da União</a>
             </div>
         </div>
-        <div class="col">
-            <div class="card">
-                <div class="card-content">
-                    <h3>Card title</h3>
-                    <p>Non excepteur do ut eiusmod exercitation nostrud consectetur amet dolore cupidatat. Ea sit deserunt dolor tempor aute ullamco dolor Lorem voluptate tempor elit aliqua. Veniam amet et eu ipsum tempor qui elit officia non.</p>
-                </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>AUTORIZAÇÃO DE RESIDÊNCIA</h3>
+                <p>Regularização migratória para estrangeiros que desejam residir legalmente no Brasil.</p>
+                <ul>
+                    <li><p>Passaporte;</p></li>
+                    <li><p>CPF;</p></li>
+                    <li><p>Certidão de nascimento ou casamento;</p></li>
+                    <li><p>Antecedentes criminais;</p></li>
+                    <li><p>Comprovante de residência;</p></li>
+                    <li><p>Foto 3x4;</p></li>
+                    <li><p>Documentos específicos conforme a modalidade solicitada.</p></li>
+                </ul>
             </div>
         </div>
-        <div class="col">
-            <div class="card">
-                <div class="card-content">
-                    <h3>Card title</h3>
-                    <p>Non excepteur do ut eiusmod exercitation nostrud consectetur amet dolore cupidatat. Ea sit deserunt dolor tempor aute ullamco dolor Lorem voluptate tempor elit aliqua. Veniam amet et eu ipsum tempor qui elit officia non.</p>
-                </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>REUNIÃO FAMILIAR</h3>
+                <p>Processos destinados à regularização migratória de familiares de brasileiros ou residentes no Brasil.</p>
+                <ul>
+                    <li><p>Documento de identificação do familiar;</p></li>
+                    <li><p>Certidão que comprove o vínculo familiar;</p></li>
+                    <li><p>Passaporte;</p></li>
+                    <li><p>CPF;</p></li>
+                    <li><p>Comprovante de residência;</p></li>
+                    <li><p>Demais documentos exigidos pela legislação migratória.</p></li>
+                </ul>
             </div>
         </div>
-        <div class="col">
-            <div class="card">
-                <div class="card-content">
-                    <h3>Card title</h3>
-                    <p>Non excepteur do ut eiusmod exercitation nostrud consectetur amet dolore cupidatat. Ea sit deserunt dolor tempor aute ullamco dolor Lorem voluptate tempor elit aliqua. Veniam amet et eu ipsum tempor qui elit officia non.</p>
-                </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>VISTOS CONSULARES</h3>
+                <p>Orientação e assessoria para solicitação de vistos brasileiros em consulados e embaixadas.</p>
+                <ul>
+                    <li><p>Passaporte válido;</p></li>
+                    <li><p>Fotografias;</p></li>
+                    <li><p>Comprovantes financeiros;</p></li>
+                    <li><p>Cartas convite (quando aplicável);</p></li>
+                    <li><p>Formulários consulares;</p></li>
+                    <li><p>Documentos específicos para cada tipo de visto.</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>TRADUÇÃO JURAMENTADA</h3>
+                <p>Intermediação e acompanhamento de traduções juramentadas realizadas por tradutores públicos habilitados.</p>
+                <ul>
+                    <li><p>Documento original a ser traduzido.</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>APOSTILAMENTO DE HAIA</h3>
+                <p>Assessoria para validação internacional de documentos brasileiros.</p>
+                <ul>
+                    <li><p>Documento original a ser apostilado.</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>CERTIDÕES BRASILEIRAS</h3>
+                <p>Emissão de certidões cíveis, criminais, eleitorais e demais documentos necessários para processos migratórios.</p>
+                <ul>
+                    <li><p>Documento de identificação;</p></li>
+                    <li><p>CPF;</p></li>
+                    <li><p>Dados pessoais para localização dos registros.</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>CONSULTORIA EMPRESARIAL PARA ESTRANGEIROS</h3>
+                <p>Orientação para abertura de empresas, regularização documental e obtenção de documentos necessários para empreender no Brasil.</p>
+                <ul>
+                    <li><p>Documento de identificação;</p></li>
+                    <li><p>CPF;</p></li>
+                    <li><p>Comprovante de residência;</p></li>
+                    <li><p>Informações da atividade empresarial.</p></li>
+                </ul>
             </div>
         </div>
     </div>
 
-<!-- FOOTER ~ By Antonio -->
+<!-- FOOTER (Antonio) -->
 <footer class="custom-footer">
     <div class="footer-top">
         <div class="footer-column">
-            <h3>CONTATO</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+            <h4>CONTATO</h4>
+            <ul class="list-contato">
+                <li><a href="https://wa.link/8mnhw2">Whatsapp</a></li>
+                <li><a href="https://www.instagram.com/passaportebrazil_br/">Instagram</a></li>
+                <li><a>Email: passaportebrazil23@gmail.com</a></li>
+            </ul>
         </div>
-        
         <div class="footer-image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZDktMkQHl1ybtPqlF0XBGhu_3Gx8QGDowg&s" alt="That fucking bird that i hate">
+            <img src="assets/img/LogoMini.png" alt="Logo">
         </div>
-        
         <div class="footer-column">
-            <h3>ENDEREÇO</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+            <h4>ENDEREÇO</h4>
+            <p>QS 1, Rua 210, Lote 40<br>
+            Taguatinga Shopping – Torre B Sala 1119 – 11º Andar<br>
+            Areal / Águas Claras<br>
+            Brasília – DF<br>
+            CEP: 71950-904</p>
         </div>
     </div>
-    
     <div class="footer-bottom">
-        <p>Aliquip consequat laborum do dolore sit aute nisi qui Lorem in exercitation.</p>
+        <p>&copy; Todos os direitos reservados — PASSAPORTE BRAZIL LTDA.&reg;</p>
     </div>
 </footer>
 </body>

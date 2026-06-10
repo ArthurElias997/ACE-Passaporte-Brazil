@@ -4,23 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Passaporte Brazil</title>
-    <link rel="stylesheet" href="carrossel.css">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="menu.js" defer></script>
+    <link rel="icon" href="favicon_io/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
 </head>
 <body>
-    <!-- HEADER ~ By Carlos -->
+    <!-- HEADER (Carlos) -->
     <header class="header">
         <div class="header-container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="https://i.pinimg.com/originals/2e/a2/f8/2ea2f8645e6c98b436a20099a0e6ba11.png" alt="Passaporte Brazil">
+                    <img src="assets/img/LogoMini.png" alt="Passaporte Brazil">
                 </a>
             </div>
             <nav class="navbar">
-                <ul class="menu">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <ul class="menu" id="menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#quem_somos">Quem Somos</a></li>
                     <li><a href="index.html#servicos">Serviços</a></li>
@@ -31,68 +37,215 @@
         </div>
     </header>
     
-    <!-- DEPOIMENTOS ~ By Vitor -->
+    <!-- DEPOIMENTOS (Vitor) -->
     <br><center><hr width="90%" color="gray"></center><br>
     <div class="titulo">
         <center><h1>DEPOIMENTOS</h1></center>
     </div>
-    <!-- CONTEÚDO ~ Depoimentos -->
     <div class="depoimentos-container">
         <div class="depoimento-item">
-            <!-- VÍDEO ~ Depopimentos -->
-            <video controls poster="../img/capa-do-video.jpg">
-                <source src="../video/depoimento1.mp4" type="video/mp4">
-                Seu navegador não suporta a reprodução de vídeos.
+            <video controls>
+                <source src="assets/vid/Martine.mp4" type="video/mp4">
             </video>
-            <!-- DESCRIÇÃO ~ Depopimentos -->
             <div class="depoimento-texto">
-                Velit dolor ex proident ea eu ut aliqua reprehenderit deserunt. Magna fugiat irure ad in esse id laborum et.
+                <h1>MARTINE MATHURIN</h1>
+                <p>
+                    A história da Martine é a prova de que a naturalização brasileira vai muito além de um documento: ela representa a realização de um sonho para toda uma família.
+                    <br>
+                    Com o acompanhamento da Passaporte Brazil, Martine, seu esposo e seus filhos conquistaram a tão sonhada naturalização brasileira, garantindo mais segurança, estabilidade, oportunidades e a certeza de pertencer oficialmente ao país que escolheram para construir suas vidas.
+                    <br>
+                    Neste emocionante depoimento, vemos sua felicidade, gratidão e a tranquilidade de ter contado com uma equipe que acompanhou cada etapa do processo com dedicação, responsabilidade e compromisso.
+                </p>
+            </div>
+        </div>
+        <!--<div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Homi.mp4" type="video/mp4">
+            </video>
+        </div>-->
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Muie.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>MARIE SAMENTHA</h1>
+                <p>
+                    A naturalização brasileira representa muito mais do que a conclusão de um processo administrativo. Ela simboliza conquistas, oportunidades e a realização de um sonho construído com dedicação e perseverança.
+                    <br>
+                    Neste emocionante depoimento, Marie Samentha compartilha sua alegria ao alcançar esse importante objetivo e iniciar uma nova etapa de sua trajetória no Brasil.
+                    <br>
+                    Cada aprovação tem uma história única, e participar desse momento especial é o que torna nosso trabalho tão gratificante.
+                </p>
             </div>
         </div>
         <div class="depoimento-item">
-            <!-- VÍDEO ~ Depopimentos -->
-            <video controls poster="../img/capa-do-video.jpg">
-                <source src="../video/depoimento1.mp4" type="video/mp4">
-                Seu navegador não suporta a reprodução de vídeos.
+            <video controls>
+                <source src="assets/vid/VideoCasal.mp4" type="video/mp4">
             </video>
-            <!-- DESCRIÇÃO ~ Depopimentos -->
             <div class="depoimento-texto">
-                Velit dolor ex proident ea eu ut aliqua reprehenderit deserunt. Magna fugiat irure ad in esse id laborum et.
+                <h1>ALOURDES SAINTILUS & DIEUQUIFAIT AZAEL</h1>
+                <p>
+                    Neste depoimento especial, Alourdes e Dieuquifait compartilham sua experiência com a Passaporte Brazil e contam como foi receber acompanhamento, orientação e suporte durante cada etapa do seu processo. Com atendimento humanizado, transparência e compromisso, nossa equipe teve a honra de fazer parte desta importante conquista.
+                </p>
             </div>
         </div>
         <div class="depoimento-item">
-            <!-- VÍDEO ~ Depopimentos -->
-            <video controls poster="../img/capa-do-video.jpg">
-                <source src="../video/depoimento1.mp4" type="video/mp4">
-                Seu navegador não suporta a reprodução de vídeos.
+            <video controls>
+                <source src="assets/vid/Apredieu.mp4" type="video/mp4">
             </video>
-            <!-- DESCRIÇÃO ~ Depopimentos -->
             <div class="depoimento-texto">
-                Velit dolor ex proident ea eu ut aliqua reprehenderit deserunt. Magna fugiat irure ad in esse id laborum et.
+                <h1>APRENDIEL PRENCIVIL</h1>
+                <p>
+                    Natural do Haiti, Aprendiel Prencivil chegou ao Brasil carregando sonhos, desafios e a esperança de construir um futuro melhor. Neste depoimento emocionante, ele compartilha sua experiência com a Passaporte Brazil e conta como o apoio, a orientação e o acompanhamento da nossa equipe fizeram parte de uma importante conquista em sua jornada.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Trabalhador.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>OLONSON EXANTUS</h1>
+                <p>
+                    Alguns sonhos não cabem em uma cidade, em um estado ou até mesmo em um país. Alguns sonhos têm o tamanho do mundo.
+                    <br>
+                    Quando iniciou sua jornada rumo à naturalização brasileira, Olonson carregava um desejava a liberdade de conhecer novos lugares, viver novas experiências e explorar o mundo. Hoje, seu sonho se tornou realidade. Agora com naturalização brasileira e o passaporte brasileiro, inúmeras portas se abriram. Viagens, novas oportunidades e experiências inesquecíveis passaram a fazer parte da sua história.
+                    <br>
+                    Mesmo após a conclusão do processo, o vínculo permaneceu. Ao longo dos anos, Olonson continua compartilhando suas conquistas, enviando fotos de suas viagens para nós.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Moin.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>MOEIN GHOLAMALIAN</h1>
+                <p>
+                    Natural do Irã, Moein Gholamalian carrega uma história de coragem, determinação e confiança no futuro. Neste depoimento especial, ele compartilha sua experiência com a Passaporte Brazil e conta como foi sua jornada rumo à realização de seus objetivos no Brasil.
+                    <br>
+                    Com acompanhamento próximo, orientação especializada e compromisso em cada etapa do processo, nossa equipe teve a satisfação de fazer parte dessa importante conquista.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Br.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>KOKOU ANOUMOU AGBEVE</h1>
+                <p>
+                    Natural do Togo, Kokou Anoumou Agbeve viveu um momento especial ao compartilhar seu depoimento vestindo com orgulho as cores da Seleção Brasileira. Com muita emoção, ele relata sua experiência com a Passaporte Brazil, destacando a agilidade, a organização e o acompanhamento recebido durante todo o processo.
+                    <br>
+                    Sua história representa o sentimento de quem encontrou no Brasil novas oportunidades e teve ao seu lado uma equipe comprometida em transformar um sonho em realidade.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Sul.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>MARTELLY JUNIOR</h1>
+                <p>
+                    <i>“Vocês adivinham quem me ligou hoje?”</i>
+                    <br>
+                    Foi assim, com muita emoção, que Martelly Junior recebeu a notícia que tanto aguardava: sua naturalização brasileira foi aprovada.
+                    <br>
+                    Neste depoimento especial, ele compartilha a felicidade de atender o telefone e receber a confirmação de que agora é oficialmente um brasileiro naturalizado. Um momento que simboliza anos de esforço, dedicação e sonhos construídos no Brasil.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/DezAnos.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>GLENIS TRABA VAZQUEZ</h1>
+                <p>
+                    Médica cubana, Glenis Traba Vazquez sonhava em conquistar sua naturalização brasileira e, após tentativas sem o resultado esperado, encontrou na Passaporte Brazil a orientação e o suporte que precisava para transformar esse objetivo em realidade.
+                    <br>
+                    Hoje, como brasileira, ela celebra uma conquista que vai muito além de um documento: mais segurança jurídica, novas oportunidades profissionais, estabilidade para sua família e a certeza de pertencer oficialmente ao país onde escolheu construir sua história.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Medico.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>LOMBERTO ARIEL</h1>
+                <p>
+                    Médico cubano, Lomberto Ariel escolheu o Brasil para construir seu futuro e ampliar suas oportunidades profissionais. Neste depoimento, ele compartilha sua experiência com a Passaporte Brazil e conta como o processo de naturalização representou muito mais do que um documento: foi a conquista de uma nova etapa de vida, com mais segurança, estabilidade e pertencimento ao país que passou a chamar de lar.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Terno.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>FRANCEN LINDOR</h1>
+                <p>
+                    Quando a determinação encontra o caminho certo, os sonhos deixam de ser apenas planos e se transformam em realidade.
+                    <br>
+                    Francen Lindor confiou na Passaporte Brazil para conduzir seu processo e hoje celebra uma das conquistas mais importantes de sua trajetória no Brasil: a tão sonhada naturalização brasileira.
+                    <br>
+                    Neste depoimento, Francen compartilha a emoção de concluir essa etapa tão significativa, destacando a segurança, o acompanhamento e a tranquilidade que encontrou durante todo o processo.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Vermelho.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>CHRISNOL BEAUVAL CELION</h1>
+                <p>
+                    Natural do Haiti, Chrisnol Beauval Celion traz uma história de determinação, coragem e esperança. Neste depoimento, ele compartilha sua experiência com a Passaporte Brazil e relata como o acompanhamento dedicado da nossa equipe trouxe mais segurança, tranquilidade e confiança durante seu processo.
+                </p>
+            </div>
+        </div>
+        <div class="depoimento-item">
+            <video controls>
+                <source src="assets/vid/Gifs.mp4" type="video/mp4">
+            </video>
+            <div class="depoimento-texto">
+                <h1>ALHASSAN MOHAMMED</h1>
+                <p>
+                    Natural de Gana, Alhassan Mohammed escolheu compartilhar sua experiência com a Passaporte Brazil em inglês, sua língua de comunicação, demonstrando a satisfação e a confiança que marcaram sua jornada conosco.
+                    <br>
+                    Em seu depoimento, ele relata a felicidade de ter contado com uma equipe comprometida, atenciosa e preparada para acompanhá-lo em cada etapa do processo, tornando o caminho mais seguro, claro e tranquilo.
+                </p>
             </div>
         </div>
     </div>
 
-<!-- FOOTER ~ By Antonio -->
+<!-- FOOTER (Antonio) -->
 <footer class="custom-footer">
     <div class="footer-top">
         <div class="footer-column">
-            <h3>CONTATO</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+            <h4>CONTATO</h4>
+            <ul class="list-contato">
+                <li><a href="https://wa.link/8mnhw2">Whatsapp</a></li>
+                <li><a href="https://www.instagram.com/passaportebrazil_br/">Instagram</a></li>
+                <li><a>Email: passaportebrazil23@gmail.com</a></li>
+            </ul>
         </div>
-        
         <div class="footer-image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZDktMkQHl1ybtPqlF0XBGhu_3Gx8QGDowg&s" alt="That fucking bird that i hate">
+            <img src="assets/img/LogoMini.png" alt="Logo">
         </div>
-        
         <div class="footer-column">
-            <h3>ENDEREÇO</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+            <h4>ENDEREÇO</h4>
+            <p>QS 1, Rua 210, Lote 40<br>
+            Taguatinga Shopping – Torre B Sala 1119 – 11º Andar<br>
+            Areal / Águas Claras<br>
+            Brasília – DF<br>
+            CEP: 71950-904</p>
         </div>
     </div>
-    
     <div class="footer-bottom">
-        <p>Aliquip consequat laborum do dolore sit aute nisi qui Lorem in exercitation.</p>
+        <p>&copy; Todos os direitos reservados — PASSAPORTE BRAZIL LTDA.&reg;</p>
     </div>
 </footer>
 </body>

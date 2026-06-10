@@ -10,8 +10,6 @@
     font-family: "Poppins", sans-serif;
 }
 
-/*=================================================================================*/
-/* FONTE */
 html {
     scroll-behavior: smooth;
 }
@@ -26,15 +24,15 @@ body {
     font-size: 35px;
     text-decoration: none;
 }
-.titulo h1{
-    font-weight: 0.5;
+.titulo h1 {
+    font-weight: 400;
 }
 
 /*=================================================================================*/
-/* HEADER - By Carls */
+/* HEADER */
 .header {
     background-color: darkblue;
-    position: sticky; /* Faz o menu ficar fixo no topo ao rolar a página */
+    position: sticky;
     top: 0;
     z-index: 1000;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
@@ -51,7 +49,7 @@ body {
 
 /* HEADER > Logo */
 .logo img {
-    width: 80px;
+    width: 60px;
     height: auto;
     display: block;
     transition: transform 0.3s ease;
@@ -76,31 +74,50 @@ body {
     border-radius: 4px;
     transition: all 0.3s ease;
 }
-
-/* HEADER > Hover */
 .menu li a:hover {
     color: white;
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-/*=================================================================================*/
-/* FOOTER - By Ant */
-.custom-footer {
-  background-color: darkblue;
-  padding: 30px 20px;
-  box-sizing: border-box;
-}
-.custom-footer h3 {
+/* MENU HAMBURGUER */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
     color: white;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.3s ease;
+    line-height: 1;
+}
+.menu-toggle.active {
+    transform: rotate(90deg);
+}
+
+/*=================================================================================*/
+/* FOOTER */
+.custom-footer {
+    background-color: darkblue;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+.custom-footer h4 {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin: 0 0 15px 0;
 }
 .custom-footer p {
     color: rgb(200, 200, 200);
+    font-size: 13px;
 }
 
 .footer-top {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   max-width: 1200px;
   margin: 0 auto 50px auto;
   gap: 40px;
@@ -110,76 +127,78 @@ body {
   flex: 1;
   text-align: center;
 }
-.footer-column h3 {
-  font-size: 25;
-  font-weight: 400;
-  letter-spacing: 2px;
-  margin: 0 0 15px 0;
+.footer-column ul {
+    list-style: none;
 }
-.footer-column p {
-  font-size: 10;
+.footer-column a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 14px;
+}
+.footer-column a:hover {
+    text-decoration: underline;
 }
 
 .footer-image-container {
-  width: 130px;
-  height: 130px;
-  background-color: #0099ff; 
-  border-radius: 50%;
-  flex-shrink: 0; 
-  overflow: hidden; 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .footer-image-container img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; 
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .footer-bottom {
-  max-width: 1100px;
-  margin: 0 auto;
-  text-align: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
 }
 .footer-bottom p {
-  font-size: 2;
-}
-
-@media (max-width: 768px) {
-  .footer-top {
-    flex-direction: column;
-    gap: 30px;
-  }
-  
-  .footer-image-container {
-    order: -1; 
-  }
+    font-size: 12px;
 }
 
 /*=================================================================================*/
-/* QUADRO */
+/* QUADRO - Quem Somos */
 .quadro {
-    position: relative;
-    height: 450px;
     background: rgb(253, 233, 119);
     padding: 8px;
-    justify-content: center;
 }
 
 .quadro-container {
     display: flex;
-    width: 100%;
-    height: 100%;
     justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0;
 }
 
 .quadro-card {
-    width: 675px;
-    background-color: f1f1f1;
+    max-width: 675px;
+    background-color: #f1f1f1;
     border-radius: 8px;
     overflow: hidden;
     margin: 20px;
+    flex: 1 1 300px;
+}
+
+.quadro-card .card-content {
+    padding: 20px; 
+    aspect-ratio: 5/4;
+}
+
+/* Imagem sempre quadrada, independente do texto */
+.quadro-card img {
+    width: 100%;
+    aspect-ratio: 5/4;
+    object-fit: cover;
+    display: block;
 }
 
 /*=================================================================================*/
@@ -187,20 +206,19 @@ body {
 .carrossel {
     position: relative;
     width: 100%;
-    height: 450px; /* Altura do carrossel */
-    overflow: hidden; /* Esconde os slides que estão fora da tela */
+    height: 450px;
+    overflow: hidden;
 }
 
 .carrossel-container {
     display: flex;
     width: 100%;
     height: 100%;
-    transition: transform 0.5s ease-in-out; /* Efeito suave de deslize */
+    transition: transform 0.4s ease-in-out;
 }
 
-/* CARROSSEL > Slide */
 .slide {
-    min-width: 100%; /* Cada slide ocupa exatamente 100% da largura do carrossel */
+    min-width: 100%;
     height: 100%;
     display: flex;
     justify-content: center;
@@ -209,10 +227,9 @@ body {
 .slide img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Faz a imagem preencher o espaço de forma elegante e sem distorcer */
+    object-fit: cover;
 }
 
-/* CARROSSEL > Botões */
 .btn {
     position: absolute;
     top: 50%;
@@ -223,135 +240,261 @@ body {
     padding: 12px 18px;
     cursor: pointer;
     font-size: 20px;
-    border-radius: 50%; /* Botões redondos e mais modernos */
+    border-radius: 50%;
     transition: background 0.3s, transform 0.2s;
-    z-index: 10; /* Garante que os botões fiquem acima das imagens */
+    z-index: 10;
 }
 .btn:hover {
     background-color: rgba(0, 0, 0, 0.8);
-    transform: translateY(-50%) scale(1.1); /* Leve efeito de zoom no hover */
+    transform: translateY(-50%) scale(1.1);
 }
-
 .prev { left: 20px; }
 .next { right: 20px; }
 
-
 /*=================================================================================*/
-/* CARDS */
+/* CARDS - Serviços / Documentação */
 .card-container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    margin-top: 25px;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 5px;
 }
 
 .card {
-    width: 650px;
-    background-color: f1f1f1;
+    width: 100%;
+    max-width: 600px;
+    background-color: #f1f1f1;
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0px 2px 4px rgba(0,0,0,0.2);
-    margin: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 .card img {
     width: 100%;
-    height: auto;
+    height: 300px;
+    object-fit: cover;
 }
 
-/* CARDS > Conteúdo */
-.card-content{
+.card-content {
     padding: 16px;
+    flex: 1;
 }
-.card-content p{
+.card-content h3 {
+    margin-bottom: 8px;
+    color: darkblue;
+    font-size: 16px;
+}
+.card-content p {
     color: #666;
-    font-size: 24px;
-    line-height: 1.3;
+    font-size: 16px;
+    text-align: justify;
+}
+.card-content ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+.card-content ul li p {
+    font-size: 16px;
+    color: #555;
+}
+
+.link-dou {
+    padding: 12px 16px;
+    border-top: 1px solid #ddd;
+}
+.link-dou a {
+    color: darkblue;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.link-dou a:hover {
+    text-decoration: underline;
 }
 
 /*=================================================================================*/
-/* DEPOIMENTO */
+/* DEPOIMENTOS */
 .depoimentos-container {
-    background-color: #d9d9d9; 
-    padding: 40px 0;
+    background-color: #c7ffc8;
+    padding: 40px 20px;
     display: flex;
     flex-direction: column;
     gap: 40px;
 }
 
-/* DEPOIMENTO > Item */
 .depoimento-item {
     display: flex;
-    width: 80%;
+    width: 90%;
     max-width: 900px;
     margin: 0 auto;
     gap: 30px;
     align-items: flex-start;
-}
-.depoimento-item img {
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
-    display: block;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-/* DEPOIMENTO > Texto */
-.depoimento-texto {
-    flex: 1;
-}
-.depoimento-texto ul {
-    list-style-type: disc;
-    padding-left: 20px;
-}
-.depoimento-texto li {
-    font-size: 14px;
-    line-height: 1.6;
-    color: #222;
-    margin-bottom: 5px;
-}
-
-/* DEPOIMENTO > Videos/Mídia */
 .depoimento-item video,
 .depoimento-item .video-container {
-    width: 250px;
-    height: 250px;
-    flex-shrink: 0; /* Impede que o vídeo esmague em telas médias */
+    width: 280px;
+    height: 300px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    object-fit: cover;
 }
+
 .video-container iframe {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+}
+
+.depoimento-texto h1 {
+    font-size: 22px;
+    color: #000000;
+    line-height: 2;
+    vertical-align: center;
+}
+.depoimento-texto p {
+    font-size: 15px;
+    color: #4c4c4c;
+    vertical-align: middle;
+    text-align: justify;
 }
 
 /*=================================================================================*/
-/* AJUSTE DE MÍDIA */
-@media (max-width: 768px) {
-    /* AJUSTE DE MÍDIA > Header */
-    .header-container {
-        flex-direction: column;
-        gap: 15px;
-        text-align: center;
-    }
-    
-    /* AJUSTE DE MÍDIA > Menu */
-    .menu {
-        flex-direction: column;
-        gap: 8px;
+/* RESPONSIVIDADE */
+/* Tablet */
+@media (max-width: 900px) {
+    .quadro-card {
         width: 100%;
+        max-width: 100%;
+        margin: 10px 20px;
+    }
+    .quadro-card img {
+        max-height: 300px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    /* Header: logo e hamburguer lado a lado com space-between */
+    .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+    }
+
+    /* Menu hamburguer */
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        width: auto;
+        display: flex;
+        align-items: center;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: darkblue;
+        padding: 10px 0 20px 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        z-index: 999;
+    }
+    .menu.active {
+        display: flex;
     }
     .menu li {
         width: 100%;
+        text-align: center;
     }
     .menu li a {
         display: block;
-        padding: 10px;
+        padding: 14px;
+        font-size: 15px;
     }
 
-    /* AJUSTE DE MÍDIA > Vídeos */
+    /* Carrossel menor */
+    .carrossel {
+        height: 220px;
+    }
+
+    /* Quadro Quem Somos: empilha verticalmente */
+    .quadro-container {
+        flex-direction: column;
+    }
+    .quadro-card {
+        width: calc(100% - 30px);
+        max-width: 100%;
+        margin: 10px 15px;
+        flex: none;
+    }
+    .quadro-card img {
+        max-height: 220px;
+        min-height: 150px;
+    }
+
+    /* Cards: um por linha */
+    .card-container {
+        padding: 10px;
+        gap: 15px;
+    }
+    .card {
+        max-width: 100%;
+    }
+
+    /* Depoimentos: empilha vídeo + texto */
+    .depoimento-item {
+        flex-direction: column;
+        width: 95%;
+        padding: 15px;
+    }
     .depoimento-item video,
     .depoimento-item .video-container {
         width: 100%;
-        max-width: 300px;
-        height: 200px; /* Um pouco mais baixo no celular para manter a proporção widescreen */
+        height: 200px;
+    }
+
+    /* Footer */
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-bottom: 25px;
+    }
+    .footer-image-container {
+        order: -1;
+    }
+    .footer-column {
+        width: 100%;
+    }
+
+    /* Título */
+    .titulo {
+        font-size: 24px;
+    }
+}
+
+/* Telas muito pequenas */
+@media (max-width: 400px) {
+    .carrossel {
+        height: 160px;
+    }
+    .menu li a {
+        font-size: 14px;
+        padding: 12px;
     }
 }

@@ -4,24 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Passaporte Brazil</title>
-    <link rel="stylesheet" href="carrossel.css">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <script src="carrossel.js" defer></script>
+    <script src="menu.js" defer></script>
+    <link rel="icon" href="favicon_io/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
 </head>
 <body>
-    <!-- HEADER ~ By Carlos -->
+    <!-- HEADER (Carlos) -->
     <header class="header">
         <div class="header-container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="https://i.pinimg.com/originals/2e/a2/f8/2ea2f8645e6c98b436a20099a0e6ba11.png" alt="Passaporte Brazil">
+                    <img src="assets/img/LogoMini.png" alt="Passaporte Brazil">
                 </a>
             </div>
             <nav class="navbar">
-                <ul class="menu">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <ul class="menu" id="menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#quem_somos">Quem Somos</a></li>
                     <li><a href="index.html#servicos">Serviços</a></li>
@@ -35,97 +41,132 @@
     <!-- CARROSSEL DE IMAGENS -->
     <div class="carrossel">
         <div class="carrossel-container">
-            <div class="slide"><img src="bridge.jpg" alt="Cristo Redentor"></div>
-            <div class="slide"><img src="city.jpg" alt="Cidade"></div>
-            <div class="slide"><img src="vale.jpg" alt="Vale"></div>
+            <div class="slide"><img src="assets/img/mjsp.jpg" alt="Ministério da Justiça e Segurança Pública"></div>
+            <div class="slide"><img src="assets/img/CarrosselPassaporte.png" alt=""></div>
+            <div class="slide"><img src="assets/img/Itamaraty.png" alt="Palácio do Itamaraty"></div>
         </div>
-        <!-- PREV/NEXT ~ Carrosel -->
         <button class="btn prev" onclick="mudarSlide(-1)">←</button>
         <button class="btn next" onclick="mudarSlide(1)">→</button>
     </div>
 
-    <!-- HOMEPAGE ~ By Arthur -->
-    <!-- QUEM SOMOS ~ Homepage -->
+    <!-- QUEM SOMOS (Arthur) -->
     <br><center><hr width="90%" color="gray"></center><br>
-    <!-- QUEM SOMOS -->
     <div class="titulo">
         <center><h1 id="quem_somos">QUEM SOMOS</h1></center>
     </div>
-    <!-- QUADRO ~ Quem somos -->
     <div class="quadro">
         <div class="quadro-container">
             <div class="quadro-card">
                 <div class="card-content">
-                    <p>Ipsum velit deserunt adipisicing nisi reprehenderit tempor irure esse incididunt nostrud. Lorem sunt qui quis cillum tempor. Nisi est nisi officia commodo ad. Cillum consequat ea et nostrud occaecat reprehenderit ad proident Lorem consequat culpa. Elit adipisicing magna duis laborum ipsum qui. Aute fugiat est ex esse ea ipsum aliqua laboris ex ad minim laboris.</p>
+                    <p>A Passaporte Brazil é uma empresa especializada em assessoria administrativa de imigração, naturalização brasileira e regularização migratória, atuando em todo o território nacional.</p>
+                    <br>
+                    <p>Nossa missão é simplificar processos complexos e oferecer segurança, orientação e acompanhamento completo para estrangeiros que desejam construir uma nova história no Brasil.</p>
+                    <br>
+                    <p>Contamos com uma equipe altamente capacitada, liderada pelo advogado Dr. Renan Elias de Oliveira, oferecendo atendimento humanizado, acompanhamento individualizado e suporte em todas as etapas do processo administrativo.</p>
+                    <br>
+                    <p>Ao longo dos anos, já auxiliamos centenas de famílias, trabalhadores, estudantes e empreendedores estrangeiros na conquista de seus objetivos migratórios, sempre com transparência, responsabilidade e compromisso.</p>
+                    <br>
+                    <p>Mais do que processos, realizamos sonhos.</p>
                 </div>
             </div>
             <div class="quadro-card">
-                <img src="bridge.jpg" alt="Cristo Redentor">
+                <img src="assets/img/BandeiraRio.jpg" alt="Bandeira do Brasil">
             </div>
         </div>
     </div>
     
-    <!-- SERVIÇOS ~ Homepage -->
+    <!-- SERVIÇOS (Arthur) -->
     <br><center><hr width="90%" color="gray"></center><br>
     <div class="titulo">
         <center><h1 id="servicos">SERVIÇOS</h1></center>
     </div>
-    <!-- CARDS ~ Homepage -->
     <div class="card-container">
         <div class="card">
-            <img src="bridge.jpg" alt="Cristo Redentor">
+            <img src="assets/img/BandeiraMoto.jpg" alt="Bandeira Brasileira sobre uma moto.">
             <div class="card-content">
                 <h3>NATURALIZAÇÃO</h3>
-                <p>Esse in incididunt adipisicing eiusmod ipsum id est laborum adipisicing magna. Commodo mollit elit ex officia qui aute voluptate laborum voluptate ad. In velit reprehenderit non sunt anim do nulla sint.</p>
+                <p>Assessoria completa para obtenção da cidadania brasileira por naturalização, incluindo análise documental, protocolos, acompanhamento junto à Polícia Federal e Ministério da Justiça e Segurança Pública.</p>
             </div>
-            <!-- LINK EXTERNO DOU -->
             <div class="link-dou">
-                <a href="https://www.example.com">Diário Oficial da União</a>
+                <a href="https://www.in.gov.br/consulta">Diário Oficial da União</a>
             </div>
         </div>
         <div class="card">
-            <img src="bridge.jpg" alt="Cristo Redentor">
+            <img src="assets/img/RNM.png" alt="RNM/RNE">
             <div class="card-content">
-                <h3>OUTRO</h3>
-                <p>Est officia amet id veniam id cillum ipsum ad ex adipisicing do est labore aute. Ex in aliqua id non exercitation sit et enim. Do do quis sit deserunt velit cupidatat cillum aliqua nostrud veniam anim aliquip deserunt pariatur. In irure cillum amet pariatur commodo sunt cillum elit consectetur occaecat deserunt id duis.</p>
+                <h3>AUTORIZAÇÃO DE RESIDÊNCIA</h3>
+                <p>Regularização migratória para estrangeiros que desejam residir legalmente no Brasil.</p>
             </div>
         </div>
         <div class="card">
-            <img src="bridge.jpg" alt="Cristo Redentor">
+            <img src="assets/img/Familia1.jpg" alt="Família Reunida para foto.">
             <div class="card-content">
-                <h3>OUTRO</h3>
-                <p>Lorem exercitation ullamco ipsum ad sunt aliquip officia. Commodo consectetur aliquip ut irure ea proident magna in occaecat veniam excepteur deserunt commodo. Nulla proident exercitation nostrud ut ullamco dolore adipisicing reprehenderit nostrud laboris incididunt anim. Consectetur voluptate anim et culpa pariatur occaecat officia irure velit aute irure anim irure.</p>
+                <h3>REUNIÃO FAMILIAR</h3>
+                <p>Processos destinados à regularização migratória de familiares de brasileiros ou residentes no Brasil.</p>
             </div>
         </div>
         <div class="card">
-            <img src="bridge.jpg" alt="Cristo Redentor">
+            <img src="assets/img/MulherPassaporte.jpg" alt="Mulher com o Passaporte na mão.">
             <div class="card-content">
-                <h3>OUTRO</h3>
-                <p>Voluptate sunt ut nulla culpa excepteur elit. Officia laboris aute velit non ex qui cillum. Cupidatat esse ullamco est irure. Consectetur aliquip velit amet nulla id excepteur consectetur nostrud deserunt aliquip fugiat. Magna Lorem nisi aute cillum velit eu esse dolore. Labore minim reprehenderit veniam proident irure nisi officia adipisicing id enim pariatur tempor irure. Esse dolor duis magna esse fugiat occaecat fugiat qui pariatur velit do.</p>
+                <h3>VISTOS CONSULARES</h3>
+                <p>Orientação e assessoria para solicitação de vistos brasileiros em consulados e embaixadas.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assets/img/Traducao2.jpg" alt="Documentos estrangeiros.">
+            <div class="card-content">
+                <h3>TRADUÇÃO JURAMENTADA</h3>
+                <p>Intermediação e acompanhamento de traduções juramentadas realizadas por tradutores públicos habilitados.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assets/img/Carimbo.jpg" alt="Carimbro sobre documentos.">
+            <div class="card-content">
+                <h3>APOSTILAMENTO DE HAIA</h3>
+                <p>Assessoria para validação internacional de documentos brasileiros.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assets/img/Documentos.jpg" alt="Documentos em uma mesa.">
+            <div class="card-content">
+                <h3>CERTIDÕES BRASILEIRAS</h3>
+                <p>Emissão de certidões cíveis, criminais, eleitorais e demais documentos necessários para processos migratórios.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assets/img/Advogado.jpg" alt="Advogado.">
+            <div class="card-content">
+                <h3>CONSULTORIA EMPRESARIAL PARA ESTRANGEIROS</h3>
+                <p>Orientação para abertura de empresas, regularização documental e obtenção de documentos necessários para empreender no Brasil.</p>
             </div>
         </div>
     </div>
 
-<!-- FOOTER ~ By Antonio -->
+<!-- FOOTER (Antonio) -->
 <footer class="custom-footer">
     <div class="footer-top">
         <div class="footer-column">
-            <h3>CONTATO</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+            <h4>CONTATO</h4>
+            <ul class="list-contato">
+                <li><a href="https://wa.link/8mnhw2">Whatsapp</a></li>
+                <li><a href="https://www.instagram.com/passaportebrazil_br/">Instagram</a></li>
+                <li><a>Email: passaportebrazil23@gmail.com</a></li>
+            </ul>
         </div>
-        
         <div class="footer-image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZDktMkQHl1ybtPqlF0XBGhu_3Gx8QGDowg&s" alt="That fucking bird that i hate">
+            <img src="assets/img/LogoMini.png" alt="Logo">
         </div>
-        
         <div class="footer-column">
-            <h3>ENDEREÇO</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque euismod volutpat magna nec gravida. Vivamus ut ante risus. Sed in ornare nisl, quis dictum sem. Fusce massa diam, volutpat rutrum ultricies eu, lobortis nec lorem. Donec magna erat, gravida a sapien ornare, hendrerit lobortis nisi.</p>
+            <h4>ENDEREÇO</h4>
+            <p>QS 1, Rua 210, Lote 40<br>
+            Taguatinga Shopping – Torre B Sala 1119 – 11º Andar<br>
+            Areal / Águas Claras<br>
+            Brasília – DF<br>
+            CEP: 71950-904</p>
         </div>
     </div>
-    
     <div class="footer-bottom">
-        <p>Aliquip consequat laborum do dolore sit aute nisi qui Lorem in exercitation.</p>
+        <p>&copy; Todos os direitos reservados — PASSAPORTE BRAZIL LTDA.&reg;</p>
     </div>
 </footer>
 </body>
